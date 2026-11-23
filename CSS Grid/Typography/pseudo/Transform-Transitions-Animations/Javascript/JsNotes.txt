@@ -1071,7 +1071,18 @@
         //code is executed
       });  
 
-  2 . change  
+  2 . change  :  The event occurs when the user changes the value of an input element and commits that changes  
+      
+        for text inputs , it fires when the user changes the value and leaves field 
+
+        for dropdowns and checkboxes 
+
+        Syntax :  
+           
+             element.addEventListner('change'.function(){
+
+             });
+
 
   3 . input  : When the user enters , removes from the HTML element a event is occured 
 
@@ -1080,4 +1091,59 @@
         //code is executed
       });  
 
-  4. submit
+ 
+  4. submit : The event occurs when a  user submits an HTML form 
+
+    Syntax : 
+        
+        element.addEventListener('submit',function(event){
+
+
+        });
+
+        ----> Event is an object which is passed to the event handler when an event occurs 
+           
+               it contains the info about the event that happend 
+          
+            we generally use the parameter name event or e to access it 
+
+
+
+    ----> Date : 23/11/26
+
+
+    --- change , submit event 
+
+
+
+    ----> Form validation  
+     
+       
+      ---- Client- Side validation 
+
+          -- is the process of checking the information entered by a user in the browser before submitting the
+              form to the  server
+
+          -- we use JS to check whether the user has entered valid information  
+
+        
+      ---> Validation conditions 
+
+       1. Required validation : Checks whether  a field is empty or not 
+
+
+       2 .Email validation : Checks whether an email adddress has a valid  format  
+
+
+       3. Minimum length : Checks the whether the input  has the required min characters
+
+       4.  Maximum lenght : checks Whether  the input  has the required max characters
+    
+       5. Number Validation :  Checks whether the entered value is numeric 
+
+
+       6. PassWord Validation :  Checks the password requirements 
+
+
+       7. Mobile validation :  Checks the mobile number format 
+       

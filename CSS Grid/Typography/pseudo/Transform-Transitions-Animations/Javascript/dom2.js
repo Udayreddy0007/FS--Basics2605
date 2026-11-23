@@ -142,3 +142,35 @@
 
 //      disOut.textContent=stdName.value;
 // });
+
+
+
+// change 
+
+// let course = document.getElementById('course');
+// let res = document.getElementById('res');
+
+// course.addEventListener('change',function(){
+
+//      res.textContent = "The user has selected this " +course.value;
+
+// });
+
+
+
+//Submit 
+
+
+ 
+// let form = document.getElementById('Regform');
+
+// form.addEventListener('submit',function(event){
+
+//     event.preventDefault();
+
+//     alert("Form is submitted Successfully");
+//     // console.log(event.type);
+//     console.log(event.target);
+
+
+// })
