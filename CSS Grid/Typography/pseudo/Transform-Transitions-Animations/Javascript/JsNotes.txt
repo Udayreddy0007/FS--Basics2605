@@ -1147,3 +1147,37 @@
 
        7. Mobile validation :  Checks the mobile number format 
        
+
+
+----> Date : 24/11/26
+
+ 
+   -----> Email validation , password validation  , show Password 
+
+     
+  ----> Confirm password validation 
+
+
+      -- checks whether the password and confirm passwords fields contain the same value 
+
+
+
+------> Synchronous JS and Asynchronous Js
+
+
+   ---Synchronous Js : it will execute the code line by line . before the next line  executes it waits for the previous line 
+             to complete its executions 
+     
+       
+       ex :  
+                console.log('First one');
+                console.log('Second one');
+                console.log('Third one');
+
+
+
+     -- Asynchronous  JS:  Allow certain operation to happen without blocking the execution of the remaining code 
+     
+        -- js does not need to wait for a time consuming operation to finish before  executing the nxt statements
+
+
