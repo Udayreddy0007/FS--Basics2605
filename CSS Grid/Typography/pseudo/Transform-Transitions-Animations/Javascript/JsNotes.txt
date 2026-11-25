@@ -1176,8 +1176,88 @@
 
 
 
-     -- Asynchronous  JS:  Allow certain operation to happen without blocking the execution of the remaining code 
+  ---- Asynchronous  JS:  Allow certain operation to happen without blocking the execution of the remaining code 
      
         -- js does not need to wait for a time consuming operation to finish before  executing the nxt statements
 
+    
+     ex :  place a food order  -- Kitchen starts preparing the food  --- certain
+          meanwhile you can continue talking withyour friends  
+           once the food is ready , the waiter brings it to you    
+               
+  
+
+  ---- Date : 25/11/26
+
+    
+     ---> Synchronous       vs   Asynchronous 
+
+
+Synchronous :   -executes the code sequentially 
+                -each operation waits for the previous one to finish
+                - can block further execution
+                - simple sequential execution
+
+Asynchronous :  - Allows other code to execute while waiting 
+                - Certain operations can complete later 
+                - Helps  avoid blocking during  waiting operations 
+                - Uses callback , promises and async / await 
+
+    
+
+----> Callback function :   
+   
+        A callback function is a function that is passed as an argument to function and 
+          is executed by that function .
+ 
+   ---> Function passed as an argument we call it as callbackfunction 
+   ---> function receiving the anothe rfunction Higher-order function
+   ---> Function execution using the parentheses callback()
+
+
+
+
+----> Event Loop  : It is a mechanism in JS  that helps to manage the execution of Synchronous and Asynchronous code
+
+      ---- it coordinates with Call Stack , Web API's , Callback Queue so that Asynchronous callback can be
+           executes when the call stck is available  
+
+
+  -----> Components of Event  
+   
+     1. Call Stack : is where the JS executes functions 
+      
+       
+        -- Whenever a function is called , it gets added to the call stack , After execution it is removed 
+      
+
+    2 . Web API's  : Provide some browser features 
+       
+         
+         . setTimeout() 
+         . DOM events 
+         . Fetch API 
+
+    3 . Callback Queue (Task Queue) - When the timer finishes or an event occurs its callback is placed
+           
+           in the callback Queue. 
+
+          it waits there until the Call Stack becomes empty 
+
+
+    4 . event loop : Continuously checks whether the call stack is empty 
+      
+       if the stack is empty . it allows the eligible queued callbacks to move into the stack for execution
+           
+
+  ----> CallBack Hell : happens when multiple callbacks are nested inside one another making  the code difficult
+                 to understand   , to read and maintain 
+
+
+            
+      
+    
+           
+
+   
 
