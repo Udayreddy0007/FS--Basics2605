@@ -1254,10 +1254,105 @@ Asynchronous :  - Allows other code to execute while waiting
                  to understand   , to read and maintain 
 
 
-            
-      
-    
-           
 
+
+-----> Date :26/11/26 
+
+  
+  ----> Promises :  is an object in JS that represents the eventual complition or a failure of an Asynchronous 
+              
+              operation  
+       
+       
+        Syntax :   
+            
+              let myPromise = new Promise(function(resolve , reject){
+
+                     //Asynchronous operation
+                     
+              });
+
+
+         -- new Promise -- creates a new promise 
+
+         -- resolve  -- used when the operation is successfully 
+
+        -- reject -- used when the operation  fails 
+              
+ 
+ ----> Promise States  :  
+      
+    1. pending : the operation is still pending . The result is not available yet  
+       
+    2 . fulfilled :  the operation is completed successfully  
+
+    3 . Rejected : The operation  failed due to an error   
+    
+
+  Note : Once a promise becomes fulfilled or rejected it is called as settled   promise  
+         its state cannot be changed again 
    
 
+---> then()  method : is used to handle the successsful result of a promise 
+
+   --- when ever the promise is fulfilled  the code inside the then() gets executed 
+
+ 
+    Syntax :   
+        
+          promise.then(function(result){
+               
+               // success code
+
+          })
+                         
+  
+---> catch() method  : is used to handle the errors or rejjected promises 
+   
+    --- Whenever  a promise is rejected the code inside the catch () gets executed 
+        
+      
+    Syntax :  
+      
+          promise.catch(function(error){
+
+                    
+                    // Error handling code
+
+          });
+
+
+-----> Finally() method :  this method executes after a promise settles .Whether it is fulfilled or rejected 
+   
+       it is generally used to cleanup operations 
+
+      for examples 
+
+      -- Hiding  a loading spinner 
+      -- Closing  a connection 
+      -- Displaying a final status 
+      -- Cleaning up resources  
+
+  Syntax :  
+
+          promise.finally(() =>{
+       
+                   
+                      // code that always executes after the settlement 
+
+          }); 
+
+
+   --- Note : finally doesnt receives any resolved value or any rejection reason as an argument automically 
+
+
+
+---> Promises  chaining 
+     
+     --> Means connecting multiple .then() methods to execute  asynchronous operations one after another 
+
+     -- it helps us to avoid writing that deeply nested callbacks 
+
+
+
+  
