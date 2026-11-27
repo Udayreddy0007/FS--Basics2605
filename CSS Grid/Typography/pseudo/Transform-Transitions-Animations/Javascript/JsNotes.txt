@@ -1355,4 +1355,144 @@ Asynchronous :  - Allows other code to execute while waiting
 
 
 
-  
+
+----> Date : 27 / 11 / 26 
+
+----> Async / Await :  
+
+    -- is a modern  JS feature which allow us to write asynchronous code in a simpler and more readable way 
+      
+      it makes the asynchronous code look  similar to the normal synchronous code  
+
+
+
+ ex : Imagine your are fetching some user details from a server . instead of using multiple .then() methods we can 
+      use Async and await
+
+   
+   1 . Async :  This keyword is used before the function declaration to make that function asynchronous 
+     
+       
+       Syntax : 
+         
+            async function functionName(){
+
+                      //code
+
+            }
+     
+
+     Note :  
+           --We declared a function using async keyword  
+           --whenever we use  async , JS automatically returns a promise
+           -- The returned value is a resolved value of that promise
+
+-- To access the actual value we can use .then() 
+ 
+
+
+-----> 2 . await() : 
+   
+    --- It is used for a promise to settle
+
+  ----> it pauses the execution of async function around the promises until the promise is fulfilled or
+        rejected 
+
+
+    Syntax :  
+       
+             async function functionName () {
+
+                   
+                    let result = await promise; 
+               
+             }
+
+
+Note :  awaits doesnot blocks the entire JS program . it pauses only the execution of the Surrounding Async 
+
+             functions  while allowing other JS Tasks to continue 
+
+             
+
+--------> Difference btw the promise and Async / await 
+
+   ----> The above topic codes has been written inside the Advance.js file refer that 
+
+
+   Note :  Async and Await doesnot replace the Promise it's an another way of working with the promises
+
+
+
+
+----->  Error Handling :  
+    
+     While writing the JS programs , errors can occur 
+
+      ex : 
+
+      1. Server connection error 
+      2. Invalid user input 
+      3. API request  
+      4. Databases or data retrival errors 
+
+
+----- To handles these errors without interupting the expected flow of our program , JS provides Try and catch
+
+
+        
+        Syntax : 
+             
+              
+          try{
+       
+                    // code that may cause an error
+
+               
+          }
+           catch{
+
+
+                          // handle the error
+           }
+
+
+
+---> Handling the Promises errors using the  Async and await 
+     
+     --- we are combining the concepts   
+
+
+
+
+-----> Throw : it is used to generate our own errors  manually 
+
+     Sometimes JS doesnot automatically identify a business rule problem . in that case we can use throw 
+
+    
+
+  syntax :   throw new Error("Error message");
+
+
+
+  -----> Finally block : contains the code executes after the try / catch process whether an error ocurr or not
+
+
+     --- used for the cleanup operation 
+
+       syntax : 
+           
+
+           try{
+
+
+           }
+
+           catch(error){
+
+
+           }
+           finally{
+
+                 // always executes 
+           }
