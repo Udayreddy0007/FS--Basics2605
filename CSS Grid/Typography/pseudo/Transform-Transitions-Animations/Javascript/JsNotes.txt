@@ -1496,3 +1496,214 @@ Note :  awaits doesnot blocks the entire JS program . it pauses only the executi
 
                  // always executes 
            }
+
+
+
+
+------> Date : 28/11/26 
+
+
+----> Fetch api : it will provide an interface for Sending / Requesting the infromation over a server 
+      
+  
+  ----> HTTP Basics :  Hypertext Transfer protocol used to exchange the data between the browser and the server
+     
+      
+
+       ----> HTTP Methods :  
+           
+             GET  : used to retrive the data 
+
+             POST  : Creating the data and updating in the server
+
+             PUT    : Update the existing data  
+                
+                ex :   student = name  , id , course
+
+             PATCH   : Updating the partial data  
+                        
+                    ex :  student name , student id , student course
+
+             DELETE  : Clearing the data 
+
+
+  -----> Browsers status code :
+
+             200 - ok (You already requested for something in response you recieved something) 
+
+             201  - you created some new data and sended to the server  
+
+             400 - bad connection 
+
+             401 - unauthorized 
+            
+             403 - forbidden 
+
+             404 - Not found 
+
+             500 - internal server error 
+              
+
+-----> fetch api :  is a JS feature used to send the HTTP requests and receive data from a server 
+
+      we use this fetch api to communicate with the backend applications and external apis 
+
+  
+       request , response both are objects in JS 
+
+
+   Syntax :  
+      
+          fetch(API_URL)
+            .then(response => response.json())
+            .then(data =>{
+
+              console.log(data)
+            })   
+            .catch(error =>{
+
+              console.log(error);
+            })
+                  
+                   or
+
+         
+            let promise = fetch(URL , options);
+
+  
+  ----> fetch is keyword used to fecth the API 
+
+
+  ---> JSON :  when ever we make a request for data in response we get JSON Object 
+          
+        Javascript object notation used for data formate 
+
+
+        ex :   
+           
+               JS object  
+
+
+               let student = {
+
+                    name : "Uday" , 
+                    id : "1437R"
+               }
+        
+          JSON object  
+
+               {
+
+                      "name" : 'Uday' ,
+                        "id" : '1437R'
+
+               }
+
+
+
+ ----> Get free APIs from this link (https://free-apis.github.io/#/browse)
+
+  ----> fetch api url  ---https://dogapi.dog/api/v2/breeds?page[number]=1  
+                       
+                       --- https://jsonplaceholder.typicode.com/users
+
+  
+    ----> Json Methods 
+
+      JSON.parse() 
+      JSON.Stringfy()
+
+
+   1 . JSON.parse() : converts the JSON String into  a JS Object 
+ 
+
+     Syntax :  JSON.parse(jsonstring);
+
+
+  2 . JSON.Stringfy() : convert a JS object into a JSON string
+
+      Syntax : JSON.Stringfy(object);
+
+
+
+  ---> Browser Storage :  
+     
+     Javascript Provide two types of Browser storage Mechanisms 
+      
+    1. localStorage 
+    2. sessionStorage
+
+
+
+1.LocalStorage :  is a browser storage mechanism that allows us to store data in the user's browser 
+     
+     the stored data remains  available even after 
+
+     -- Refreshing page
+     -- Closing the browser
+     -- Restarting the Browser
+
+---- data remains  Until unless it's explicitly removed or cleared
+
+---localStorage Methods
+
+    setItem -- store data (localStorage.setItem());
+    getItem -- retrive data
+    removeItem -- Remove specific Data
+    clear() -- Remove all the data
+
+
+
+2 . SessionStorage: 
+
+    is also used to store the data in the browser 
+
+  However , its data is available only fo the liftime of a particular browser's tab page session 
+
+  when the tab or windows is closed the sessionStorage is cleared 
+
+
+   same method as localStorage --setItem , getItem , removeItem , clear 
+
+
+
+
+----> ES6 Features :  ES6 stands for ECMAScript 2015 . it is a Major Update to the JS that introduced serveral
+                 
+                 new features to make JS easier to write and Maintain 
+                
+              
+    ---- some of the imporatnt ES6 features  
+       
+       --Arrow Function 
+       -- let and const 
+       -- template literals
+       -- Destructuring
+       -- Spread operators 
+       --Default parameters
+       -- Optional chaning 
+       -- Nullish coalescing 
+       -- Modules 
+
+
+
+----> Optinal chaning(?.)
+  
+    allow us to safely access the properties  inside an objects  without getting an error when an intermediate 
+     value is null or undefined 
+
+
+  ----> Module :  
+     
+    Module allow us to divide the JS code into multiple files which can be reused wherever Required
+
+
+
+  instead of writing all our js code in a file we can separate our code into different files
+
+
+Types of module operations 
+
+Export  : sending the functions , variables or classes from one file
+
+import :receiving and using the expored functions , variables or classes in the another file

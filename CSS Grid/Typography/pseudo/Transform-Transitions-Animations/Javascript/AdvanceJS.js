@@ -503,3 +503,66 @@
 
 //     console.log("The execution is completed");
 // }
+
+
+
+// JSON Methods 
+ 
+
+// 1. JSON.parse 
+
+
+// let usersData = `{"name" : "Uday" , "age":"24"}`;
+
+// let  jsData = JSON.parse(usersData); // JSON string convertion into the JS Object jsData  is a JS object 
+
+//   console.log(jsData.name);   // object properties accessing separately
+//   console.log(jsData.age);
+
+
+
+  // 2. JSON.Stringfy()
+
+
+
+//   let  student ={
+
+//     stdName : "Uday",
+//     stdId : "1437R",
+//     stdCourse : "FullStack-Development"
+//   }
+
+//   let jsonData = JSON.stringify(student);
+//   console.log(jsonData);
+
+
+// Local Storage 
+
+
+//  localStorage.setItem("userName" , "Uday") ; // Key-Value pairs
+// localStorage.removeItem('userName');
+// localStorage.clear();
+
+
+
+// Session Storage
+
+
+// sessionStorage.setItem("username","uday");
+// let na = sessionStorage.getItem('username');
+// console.log(na);
+     
+
+
+
+// ES6 features 
+
+// optional chaining(?.)
+
+
+//  let  student ={
+
+//     name:"uday",
+//     id : "1437R"
+//  };
+// console.log(student.email?.city);
